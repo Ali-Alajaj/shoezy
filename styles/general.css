@@ -1,0 +1,10 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background-color: rgb(123, 126, 132);
+  padding-top: 67px;
+  background: linear-gradient(to right, rgb(236, 153, 0), rgb(155, 126, 70));
+  position: relative;
+}
+
+p {margin: 0;}
